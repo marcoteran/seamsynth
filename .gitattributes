@@ -1,0 +1,12 @@
+# Same line-ending rules as the source repository: source hashes recorded in bundles stay
+# identical on Windows and Linux checkouts.
+* text=auto eol=lf
+*.py text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+*.cff text eol=lf
+*.parquet binary

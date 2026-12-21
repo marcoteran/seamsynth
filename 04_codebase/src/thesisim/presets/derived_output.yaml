@@ -1,0 +1,90 @@
+step_detector:
+  clock:
+    id: step_detector
+    enabled: true
+    rate:
+      value: 10.0
+      unit: Hz
+      provenance: &id001
+        kind: declared_assumption
+        verified: false
+        note: Optional E0 delivered-channel timing/noise/fault assumptions; no device
+          calibration.
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  instrument:
+    sigma:
+      value: 0.0
+      unit: m/s2
+      provenance: *id001
+    quantum:
+      value: 0.0
+      unit: m/s2
+      provenance: *id001
+    minimum:
+      value: 1.0e-06
+      unit: m/s2
+      provenance: *id001
+    maximum:
+      value: 100.0
+      unit: m/s2
+      provenance: *id001
+pdr:
+  clock:
+    id: pdr
+    enabled: true
+    rate:
+      value: 10.0
+      unit: Hz
+      provenance: *id001
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  instrument:
+    sigma:
+      value: 0.0
+      unit: m
+      provenance: *id001
+    quantum:
+      value: 0.0
+      unit: m
+      provenance: *id001
+    minimum:
+      value: -5.0
+      unit: m
+      provenance: *id001
+    maximum:
+      value: 5.0
+      unit: m
+      provenance: *id001
+radio_receiver_white_sigma:
+  value: 0.5
+  unit: dB
+  provenance: *id001

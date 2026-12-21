@@ -1,0 +1,78 @@
+survey:
+  method: grid
+  spacing:
+    value: 1.0
+    unit: m
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  height:
+    value: 1.2
+    unit: m
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  random_count: 100
+  custom: []
+collection:
+  samples_per_point: 30
+  interval:
+    value: 1.0
+    unit: s
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  headings:
+  - value: 0.0
+    unit: rad
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  - value: 1.5707963267948966
+    unit: rad
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  - value: 3.141592653589793
+    unit: rad
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  - value: 4.71238898038469
+    unit: rad
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  carrying_modes:
+  - handheld_texting
+  sessions:
+  - id: session_0
+    start_time:
+      value: 0.0
+      unit: s
+      provenance:
+        kind: declared_assumption
+        note: Editable static survey design; synthetic and uncalibrated.
+        verified: false
+    power_offsets: {}
+    failed_transmitters: []
+split:
+  method: spatial_block
+  block_size:
+    value: 5.0
+    unit: m
+    provenance:
+      kind: declared_assumption
+      note: Editable static survey design; synthetic and uncalibrated.
+      verified: false
+  fractions:
+  - 0.6
+  - 0.2
+  - 0.2

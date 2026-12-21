@@ -1,0 +1,7 @@
+# Test-only tools for the public CI (not runtime dependencies of SeamSynth 1.0.0).
+# hypothesis, networkx and import-linter use the pins of the doctoral sim/sim-dev extras.
+pytest==9.2.0
+pytest-xdist==3.9.0
+hypothesis==6.168.0
+networkx==3.6.1
+import-linter==2.15

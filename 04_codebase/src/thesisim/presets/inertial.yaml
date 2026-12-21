@@ -1,0 +1,331 @@
+instruments:
+- kind: accelerometer
+  clock:
+    id: accelerometer
+    enabled: true
+    rate:
+      value: 100.0
+      unit: Hz
+      provenance: &id001
+        kind: declared_assumption
+        reference: null
+        verified: false
+        note: Uncalibrated E0 instrument fixture; editable engineering assumptions,
+          not a measured phone specification.
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.01
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0001
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  response:
+  - - value: 1.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+  - - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 1.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+  - - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 1.0
+      unit: '1'
+      provenance: *id001
+  initial_bias:
+  - value: 0.0
+    unit: m/s2
+    provenance: *id001
+  - value: 0.0
+    unit: m/s2
+    provenance: *id001
+  - value: 0.0
+    unit: m/s2
+    provenance: *id001
+  white_density:
+  - value: 0.002
+    unit: m/s2 sqrt(s)
+    provenance: *id001
+  - value: 0.002
+    unit: m/s2 sqrt(s)
+    provenance: *id001
+  - value: 0.002
+    unit: m/s2 sqrt(s)
+    provenance: *id001
+  bias_diffusion:
+  - value: 0.0001
+    unit: m/s2/sqrt(s)
+    provenance: *id001
+  - value: 0.0001
+    unit: m/s2/sqrt(s)
+    provenance: *id001
+  - value: 0.0001
+    unit: m/s2/sqrt(s)
+    provenance: *id001
+  saturation:
+  - value: 160.0
+    unit: m/s2
+    provenance: *id001
+  - value: 160.0
+    unit: m/s2
+    provenance: *id001
+  - value: 160.0
+    unit: m/s2
+    provenance: *id001
+  quantization:
+  - value: 0.001
+    unit: m/s2
+    provenance: *id001
+  - value: 0.001
+    unit: m/s2
+    provenance: *id001
+  - value: 0.001
+    unit: m/s2
+    provenance: *id001
+- kind: gyroscope
+  clock:
+    id: gyroscope
+    enabled: true
+    rate:
+      value: 100.0
+      unit: Hz
+      provenance: *id001
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.01
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0001
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  response:
+  - - value: 1.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+  - - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 1.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+  - - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 1.0
+      unit: '1'
+      provenance: *id001
+  initial_bias:
+  - value: 0.0
+    unit: rad/s
+    provenance: *id001
+  - value: 0.0
+    unit: rad/s
+    provenance: *id001
+  - value: 0.0
+    unit: rad/s
+    provenance: *id001
+  white_density:
+  - value: 0.0002
+    unit: rad/s sqrt(s)
+    provenance: *id001
+  - value: 0.0002
+    unit: rad/s sqrt(s)
+    provenance: *id001
+  - value: 0.0002
+    unit: rad/s sqrt(s)
+    provenance: *id001
+  bias_diffusion:
+  - value: 1.0e-05
+    unit: rad/s/sqrt(s)
+    provenance: *id001
+  - value: 1.0e-05
+    unit: rad/s/sqrt(s)
+    provenance: *id001
+  - value: 1.0e-05
+    unit: rad/s/sqrt(s)
+    provenance: *id001
+  saturation:
+  - value: 35.0
+    unit: rad/s
+    provenance: *id001
+  - value: 35.0
+    unit: rad/s
+    provenance: *id001
+  - value: 35.0
+    unit: rad/s
+    provenance: *id001
+  quantization:
+  - value: 0.0001
+    unit: rad/s
+    provenance: *id001
+  - value: 0.0001
+    unit: rad/s
+    provenance: *id001
+  - value: 0.0001
+    unit: rad/s
+    provenance: *id001
+- kind: magnetometer
+  clock:
+    id: magnetometer
+    enabled: true
+    rate:
+      value: 50.0
+      unit: Hz
+      provenance: *id001
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.01
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0001
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  response:
+  - - value: 1.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+  - - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 1.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+  - - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 0.0
+      unit: '1'
+      provenance: *id001
+    - value: 1.0
+      unit: '1'
+      provenance: *id001
+  initial_bias:
+  - value: 0.0
+    unit: uT
+    provenance: *id001
+  - value: 0.0
+    unit: uT
+    provenance: *id001
+  - value: 0.0
+    unit: uT
+    provenance: *id001
+  white_density:
+  - value: 0.05
+    unit: uT sqrt(s)
+    provenance: *id001
+  - value: 0.05
+    unit: uT sqrt(s)
+    provenance: *id001
+  - value: 0.05
+    unit: uT sqrt(s)
+    provenance: *id001
+  bias_diffusion:
+  - value: 0.0005
+    unit: uT/sqrt(s)
+    provenance: *id001
+  - value: 0.0005
+    unit: uT/sqrt(s)
+    provenance: *id001
+  - value: 0.0005
+    unit: uT/sqrt(s)
+    provenance: *id001
+  saturation:
+  - value: 2000.0
+    unit: uT
+    provenance: *id001
+  - value: 2000.0
+    unit: uT
+    provenance: *id001
+  - value: 2000.0
+    unit: uT
+    provenance: *id001
+  quantization:
+  - value: 0.01
+    unit: uT
+    provenance: *id001
+  - value: 0.01
+    unit: uT
+    provenance: *id001
+  - value: 0.01
+    unit: uT
+    provenance: *id001
+faults: []
+gravity:
+  value: 9.80665
+  unit: m/s2
+  provenance: *id001
+device_lever_arm:
+- value: 0.0
+  unit: m
+  provenance: *id001
+- value: 0.0
+  unit: m
+  provenance: *id001
+- value: 0.0
+  unit: m
+  provenance: *id001
+acquisition_duration:
+  value: 10.0
+  unit: s
+  provenance: *id001

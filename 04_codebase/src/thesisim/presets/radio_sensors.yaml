@@ -1,0 +1,27 @@
+# Wi-Fi and BLE packet-scanner assumptions (E0). None of these values is a measured
+# phone or chipset specification. The radio layout, propagation, RF noise and
+# receiver profile are composed from the shipped RF presets at load time.
+wifi:
+  clock:
+    id: wifi
+    rate: {value: 0.5, unit: Hz, provenance: &assumption {kind: declared_assumption, note: "Uncalibrated synthetic packet-scanner timing assumption, not a phone or chipset measurement.", verified: false}}
+    offset: {value: 0.5, unit: s, provenance: *assumption}
+    latency: {value: 0.05, unit: s, provenance: *assumption}
+    timestamp_jitter: {value: 0.001, unit: s, provenance: *assumption}
+    dropout_probability: {value: 0.0, unit: '1', provenance: *assumption}
+  channels: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  channel_dwell: {value: 0.11, unit: s, provenance: {kind: declared_assumption, note: "Passive-dwell scale assumption; active probe/response scanning is not modeled.", verified: false}}
+  throttle: none
+  throttle_scans: 4
+  throttle_window: {value: 120.0, unit: s, provenance: {kind: literature, reference: "https://developer.android.com/develop/connectivity/wifi/wifi-scan#wifi-scan-throttling", note: "Android platform documentation describes four scans per two minutes for foreground apps; recorded, not yet verified against the cited page.", verified: false}}
+ble:
+  enabled: true
+  scan_window: {value: 4.096, unit: s, provenance: {kind: declared_assumption, note: "Low-latency style window equal to interval (100% duty); AOSP-like constant, not verified.", verified: false}}
+  scan_interval: {value: 4.096, unit: s, provenance: *assumption}
+  scan_offset: {value: 0.0, unit: s, provenance: *assumption}
+  latency: {value: 0.02, unit: s, provenance: *assumption}
+  timestamp_jitter: {value: 0.001, unit: s, provenance: *assumption}
+  packet_loss_probability: {value: 0.1, unit: '1', provenance: *assumption}
+  advertising_delay_max: {value: 0.01, unit: s, provenance: {kind: declared_assumption, note: "Pseudo-random advDelay upper bound of 10 ms as described for BLE advertising events; recorded without verification against the specification text.", verified: false}}
+  channel_spacing: {value: 0.0004, unit: s, provenance: *assumption}
+  report_min_interval: {value: 0.1, unit: s, provenance: *assumption}

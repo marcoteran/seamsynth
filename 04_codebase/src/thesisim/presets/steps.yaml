@@ -1,0 +1,21 @@
+enabled: true
+baseline_time_constant:
+  value: 0.75
+  unit: s
+  provenance: &assumption
+    kind: declared_assumption
+    note: Uncalibrated causal magnitude peak detector; engineering example only.
+    verified: false
+smoothing_time_constant: {value: 0.04, unit: s, provenance: *assumption}
+peak_threshold: {value: 0.03, unit: m/s2, provenance: *assumption}
+minimum_prominence: {value: 0.06, unit: m/s2, provenance: *assumption}
+refractory_interval: {value: 0.3, unit: s, provenance: *assumption}
+maximum_gap: {value: 0.25, unit: s, provenance: *assumption}
+latency: {value: 0.01, unit: s, provenance: *assumption}
+matching_tolerance:
+  value: 0.3
+  unit: s
+  provenance:
+    kind: declared_assumption
+    note: Audit-only tolerance to planned arclength completions, not real foot strikes.
+    verified: false

@@ -1,0 +1,15 @@
+{
+  "7": {
+    "config_hash": "b4743a63ed1420743066e0363c9853cc01faebd49203a65efd8cd9af2d82307c",
+    "parquet": {
+      "accelerometer.parquet": "3b0d1732165c929b0c3f12c7004d855958950e61599391d831685c66ba6b0aff",
+      "gyroscope.parquet": "d3e4dfe6b01765afd9a839ad83dc118663a1e22f511796390425ea7a2ac01d25",
+      "magnetometer.parquet": "cbbf4ac72517ad1af9aeb0f7d68a915b4ca611280aee807133ef9be89ad6f052",
+      "plugin_audit.parquet": "39c6c4b93bb206717e3ff2c7e0e635f636af8af2f17bf3f109d2396f4457dfb4",
+      "sensor_log.parquet": "bb7e8db859839a12d92c7d7138e6327bee9570d025e1a02dcd072d33c5595a4e",
+      "synthesis_audit.parquet": "f058f24edd4a22d21daf8139d7635b74908acfef520c4c0f2910ed2567b0c697",
+      "truth_log.parquet": "5cd54a30625fe7508d00242d4dd073cd78cb67409cb3ac93960bc24d3718dee2",
+      "tutorial_level.parquet": "6872600c6f34259a40b6d2912b674a42c74f4ceb0e5ff6b069e18ca359c5ad99"
+    }
+  }
+}

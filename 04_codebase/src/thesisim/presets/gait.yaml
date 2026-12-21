@@ -1,0 +1,29 @@
+body_height:
+  value: 1.7
+  unit: m
+  provenance: {kind: declared_assumption, note: "Uncalibrated stature used only to derive nominal step length.", verified: false}
+step_length_ratio:
+  value: 0.4
+  unit: "1"
+  provenance: {kind: declared_assumption, note: "Nominal step length / stature; not a fitted physiological relation.", verified: false}
+vertical_amplitude:
+  value: 0.02
+  unit: m
+  provenance: {kind: declared_assumption, note: "Upper bound on body-reference lift per step; derivative limits may reduce it.", verified: false}
+vertical_speed_limit:
+  value: 0.3
+  unit: m/s
+  provenance: {kind: declared_assumption, note: "Ceiling on added walking vertical speed, independent of posture transfers.", verified: false}
+vertical_acceleration_limit:
+  value: 2.0
+  unit: m/s^2
+  provenance: {kind: declared_assumption, note: "Ceiling on added walking vertical acceleration magnitude.", verified: false}
+heading_amplitude:
+  value: 0.03
+  unit: rad
+  provenance: {kind: declared_assumption, note: "Upper bound on body-yaw sway relative to walking tangent.", verified: false}
+sway_rate_limit:
+  value: 0.25
+  unit: rad/s
+  provenance: {kind: declared_assumption, note: "Ceiling on added sway yaw rate; separate from centerline turn-rate bound.", verified: false}
+max_step_events: 100000

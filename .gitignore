@@ -1,0 +1,11 @@
+# Keep the checkout clean: thesisim records `git status --porcelain` in bundle provenance.
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.hypothesis/
+.pytest_cache/
+.venv/
+digest-report/
+/data/

@@ -1,0 +1,18 @@
+rain_enabled: false
+sidewalk_width: {value: 3, unit: 'm', provenance: &assumption {kind: declared_assumption, reference: null, note: "Editable synthetic street/GNSS scenario assumption; rain is a proxy, not L-band rain physics.", verified: false}}
+road_width: {value: 10, unit: 'm', provenance: *assumption}
+building_offset: {value: 60, unit: 'm', provenance: *assumption}
+street_margin: {value: 5, unit: 'm', provenance: *assumption}
+crosswalk_width: {value: 4, unit: 'm', provenance: *assumption}
+crosswalk_x: {value: 48, unit: 'm', provenance: *assumption}
+canyon_start: {value: 20, unit: 'm', provenance: *assumption}
+canyon_length: {value: 25, unit: 'm', provenance: *assumption}
+transition_width: {value: 3, unit: 'm', provenance: *assumption}
+neighbor_width: {value: 25, unit: 'm', provenance: *assumption}
+neighbor_depth: {value: 12, unit: 'm', provenance: *assumption}
+neighbor_height: {value: 25, unit: 'm', provenance: *assumption}
+canyon_sigma_scale: {value: 4, unit: '1', provenance: *assumption}
+canyon_bias: {value: 5, unit: 'm', provenance: *assumption}
+canyon_outlier_probability: {value: 0.05, unit: '1', provenance: *assumption}
+canyon_availability_probability: {value: 0.7, unit: '1', provenance: *assumption}
+canyon_tau: {value: 30, unit: 's', provenance: *assumption}

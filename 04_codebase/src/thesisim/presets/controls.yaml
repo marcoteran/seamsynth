@@ -1,0 +1,17 @@
+minimum_transition_duration:
+  value: 1.0
+  unit: s
+  provenance: &assumption
+    kind: declared_assumption
+    reference: null
+    note: Synthetic speed-command ramp and optional variation assumptions; uncalibrated.
+    verified: false
+variation_fraction:
+  value: 0.0
+  unit: '1'
+  provenance: *assumption
+variation_interval:
+  value: 10.0
+  unit: s
+  provenance: *assumption
+events: []

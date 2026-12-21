@@ -1,0 +1,20 @@
+default:
+  strategy: corners
+  ble_count: 4
+  wifi_count: 4
+  wifi_band: 2.4GHz
+  height: {value: 2.5, unit: m, provenance: &assumption {kind: declared_assumption, note: "Uncalibrated synthetic radio layout and timing assumption.", verified: false}}
+  receiver_height: {value: 1.2, unit: m, provenance: *assumption}
+  spacing: {value: 2.0, unit: m, provenance: *assumption}
+  reference_rss: {value: -41.5, unit: dBm, provenance: {kind: thesis_corpus, reference: "04_codebase/src/thesisloc/simulation/sensors.py::synthesize_measurements", note: "Corpus EQ-004 intercept; E1 convention, not per-band site calibration.", verified: false}}
+  transmit_power: {value: 0.0, unit: dBm, provenance: *assumption}
+  ble_interval: {value: 0.1, unit: s, provenance: *assumption}
+  wifi_interval: {value: 0.1024, unit: s, provenance: *assumption}
+  sensitivity: {value: -95.0, unit: dBm, provenance: *assumption}
+  coverage_k: 3
+  antenna_heading: {value: 0.0, unit: rad, provenance: *assumption}
+  antenna_exponent: {value: 2.0, unit: '1', provenance: *assumption}
+  antenna_back_loss: {value: 20.0, unit: dB, provenance: *assumption}
+  manual: []
+overrides: []
+ambient: []

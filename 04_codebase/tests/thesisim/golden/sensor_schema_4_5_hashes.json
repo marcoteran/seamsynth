@@ -1,0 +1,29 @@
+{
+  "4": {
+    "config_hash": "c1a1f3d9d3c75b55999fde0150053578e20a7ae5618936d8dcd08ec626c4db60",
+    "parquet": {
+      "accelerometer.parquet": "01a62245dfd58af86428f7f32ddf2b7cae8676e409208b3c8288d417279c9e57",
+      "gyroscope.parquet": "b237b76ed5ca304741a8da2677a5d7413050e87a19ef376c7355d7779e81dceb",
+      "magnetometer.parquet": "68e1a7cdc76cf4d645ece2415756c535c0c261cfe7f3c5a9b15666a32717e0ab",
+      "sensor_log.parquet": "aafd556eeb75b1779f9dfa87d4daab8301b1a0cd020e9233106709e31abf4799",
+      "step_audit.parquet": "33203cd4e6f380436b80d9e07ee48468b1352cbe87368846df2706cc858ac2cb",
+      "step_detector.parquet": "4a85c2aefccbbc4734edb583a8d0ed8ef111daa7b26b381bdcef56cd3b72c56b",
+      "synthesis_audit.parquet": "55fe0abdf1aa267f71994696c9152778f36fb089642a56e3f793c543bd8ca498",
+      "truth_log.parquet": "f94747ae888bd5f5be9159d1e132d9582ac9b314ed79425b86a0b47735e3bad6"
+    }
+  },
+  "5": {
+    "config_hash": "b759abf89aa9a9195301a7e3de5595e3e122aba83fc117e41caef0a5cb4dfbf1",
+    "parquet": {
+      "accelerometer.parquet": "9fc8793bed6e24515eb1456ac2900600682316ca625dcd882aae714acb82c2af",
+      "gyroscope.parquet": "cc3cb54740bd20b6afcf3ec6d78d31b69e8316d4f69e4e824632930b36cbd5ee",
+      "magnetometer.parquet": "94c2a4aeb442bf93ef861020ae2222e70fb26ddc574ebf3bf30acc68b34a4f76",
+      "pdr.parquet": "f6ce0e27743c0dceb792fe642945039591c9172f1686e0ec4b0a62e2a2b193aa",
+      "sensor_log.parquet": "8179ccbb165acceb8fd131e18c26cf0bd1ae23b657ca896f7be7dc1196aaa010",
+      "step_audit.parquet": "33203cd4e6f380436b80d9e07ee48468b1352cbe87368846df2706cc858ac2cb",
+      "step_detector.parquet": "f6ce0e27743c0dceb792fe642945039591c9172f1686e0ec4b0a62e2a2b193aa",
+      "synthesis_audit.parquet": "55fe0abdf1aa267f71994696c9152778f36fb089642a56e3f793c543bd8ca498",
+      "truth_log.parquet": "f94747ae888bd5f5be9159d1e132d9582ac9b314ed79425b86a0b47735e3bad6"
+    }
+  }
+}

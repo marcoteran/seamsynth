@@ -1,0 +1,78 @@
+accelerometer:
+  bias_instability:
+  - value: 0.002
+    unit: m/s2
+    provenance: &id001
+      kind: declared_assumption
+      reference: null
+      note: Opt-in E0 order-of-magnitude placeholder for engineering use; not a phone
+        datasheet or calibration (ADR-047).
+      verified: false
+  - value: 0.002
+    unit: m/s2
+    provenance: *id001
+  - value: 0.002
+    unit: m/s2
+    provenance: *id001
+  bias_correlation_time:
+    value: 300.0
+    unit: s
+    provenance: *id001
+gyroscope:
+  bias_instability:
+  - value: 5.0e-05
+    unit: rad/s
+    provenance: *id001
+  - value: 5.0e-05
+    unit: rad/s
+    provenance: *id001
+  - value: 5.0e-05
+    unit: rad/s
+    provenance: *id001
+  bias_correlation_time:
+    value: 300.0
+    unit: s
+    provenance: *id001
+  g_sensitivity:
+  - - value: 0.0001
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+    - value: 0.0
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+    - value: 0.0
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+  - - value: 0.0
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+    - value: 0.0001
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+    - value: 0.0
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+  - - value: 0.0
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+    - value: 0.0
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+    - value: 0.0001
+      unit: (rad/s)/(m/s2)
+      provenance: *id001
+magnetometer:
+  bias_instability:
+  - value: 0.5
+    unit: uT
+    provenance: *id001
+  - value: 0.5
+    unit: uT
+    provenance: *id001
+  - value: 0.5
+    unit: uT
+    provenance: *id001
+  bias_correlation_time:
+    value: 600.0
+    unit: s
+    provenance: *id001

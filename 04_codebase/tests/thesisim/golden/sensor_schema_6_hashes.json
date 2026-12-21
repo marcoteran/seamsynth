@@ -1,0 +1,18 @@
+{
+  "6": {
+    "config_hash": "0cf4af04c4c9add9096bf6c8bcf8d3731f575ca7162152fda9046dbfe2fd1aa7",
+    "parquet": {
+      "accelerometer.parquet": "92ace91c7cae60ccfe7e8836f48c266c38bb372fe6c908baa50b28776179e2e3",
+      "barometer.parquet": "3214206c712a3ea83cce9865b890cfa53eb59caab51d0c81e63f55273388acaf",
+      "context.parquet": "21fd5660dec7077074368c2ad5a0417486f2be6f427129f488319823fc5293fe",
+      "gyroscope.parquet": "a512f3663bd51830e5e23b413d062639a2448daa076203d8894bf7e4d399c3f0",
+      "magnetometer.parquet": "bc271d74dc75ebef73d482b86afecd7fc90330a51763e3dc1e608419c5808c0d",
+      "optional_audit.parquet": "5ab86ab93387861a34747ba4602796ebeb35d0e7edee688d9b17d568a006ba80",
+      "sensor_log.parquet": "1be9d657230ede4b73835189bb3eae2176507ba617ef9ae25b7d44eef5b07030",
+      "synthesis_audit.parquet": "f058f24edd4a22d21daf8139d7635b74908acfef520c4c0f2910ed2567b0c697",
+      "truth_log.parquet": "5cd54a30625fe7508d00242d4dd073cd78cb67409cb3ac93960bc24d3718dee2",
+      "uwb.parquet": "aaead8f613b883ae4b9936da526670c30320f27a008060bb9771267db3579086",
+      "vio.parquet": "1920092b8018351d21cec91ae1afc0cd5481c6217ff08817c2fe0d6aa0922927"
+    }
+  }
+}

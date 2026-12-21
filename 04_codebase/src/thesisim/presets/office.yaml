@@ -1,0 +1,57 @@
+occupants: 12
+furniture_set: [desk, chair, meeting_table, kitchen_counter, refrigerator, server_rack]
+desk_layout: clusters
+width: {value: 18, unit: 'm', provenance: &assumption {kind: declared_assumption, reference: null, note: "Editable engineering office design assumption; no building-code or physical calibration claim.", verified: false}}
+depth: {value: 12, unit: 'm', provenance: *assumption}
+exterior_thickness: {value: 0.25, unit: 'm', provenance: *assumption}
+interior_thickness: {value: 0.12, unit: 'm', provenance: *assumption}
+corridor_width: {value: 1.5, unit: 'm', provenance: *assumption}
+body_radius: {value: 0.25, unit: 'm', provenance: *assumption}
+entrance_width: {value: 1.8, unit: 'm', provenance: *assumption}
+interior_door_width: {value: 0.9, unit: 'm', provenance: *assumption}
+restroom_door_width: {value: 0.8, unit: 'm', provenance: *assumption}
+window_width: {value: 1.5, unit: 'm', provenance: *assumption}
+window_spacing: {value: 3, unit: 'm', provenance: *assumption}
+desk_width: {value: 1.6, unit: 'm', provenance: *assumption}
+desk_depth: {value: 0.8, unit: 'm', provenance: *assumption}
+chair_size: {value: 0.6, unit: 'm', provenance: *assumption}
+circulation: {value: 1, unit: 'm', provenance: *assumption}
+lobby_width: {value: 4, unit: 'm', provenance: *assumption}
+lobby_depth: {value: 3, unit: 'm', provenance: *assumption}
+column_spacing: {value: 6, unit: 'm', provenance: *assumption}
+column_width: {value: 0.3, unit: 'm', provenance: *assumption}
+table_width: {value: 2.4, unit: 'm', provenance: *assumption}
+table_depth: {value: 1.2, unit: 'm', provenance: *assumption}
+counter_width: {value: 1.8, unit: 'm', provenance: *assumption}
+counter_depth: {value: 0.6, unit: 'm', provenance: *assumption}
+refrigerator_size: {value: 0.7, unit: 'm', provenance: *assumption}
+rack_size: {value: 0.5, unit: 'm', provenance: *assumption}
+placement_jitter: {value: 0.1, unit: 'm', provenance: *assumption}
+metal_moment: {value: 0.2, unit: 'A m2', provenance: *assumption}
+column_moment: {value: 0.5, unit: 'A m2', provenance: *assumption}
+nonmetal_moment: {value: 0, unit: 'A m2', provenance: *assumption}
+room_program:
+  - id: meeting
+    kind: meeting
+    width: {value: 4, unit: m, provenance: *assumption}
+    depth: {value: 3.5, unit: m, provenance: *assumption}
+  - id: manager
+    kind: manager
+    width: {value: 3, unit: m, provenance: *assumption}
+    depth: {value: 3.5, unit: m, provenance: *assumption}
+  - id: kitchenette
+    kind: kitchenette
+    width: {value: 3, unit: m, provenance: *assumption}
+    depth: {value: 2.5, unit: m, provenance: *assumption}
+  - id: restroom_1
+    kind: restroom
+    width: {value: 1.8, unit: m, provenance: *assumption}
+    depth: {value: 2, unit: m, provenance: *assumption}
+  - id: restroom_2
+    kind: restroom
+    width: {value: 1.8, unit: m, provenance: *assumption}
+    depth: {value: 2, unit: m, provenance: *assumption}
+  - id: storage
+    kind: storage
+    width: {value: 2, unit: m, provenance: *assumption}
+    depth: {value: 2, unit: m, provenance: *assumption}

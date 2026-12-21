@@ -1,0 +1,71 @@
+# M6 estimation presets. Every physical value carries provenance. Declared assumptions are
+# editable engineering placeholders, not calibrated, tuned or validated filter settings.
+# Detector likelihood hyperparameters (estimation/transition.py) are declared defaults in
+# code and listed in KNOWN_LIMITATIONS; the thesis adapters keep thesisloc's own legacy
+# defaults (filters/_common.py), which are declared assumptions of that code.
+heading:
+  rate_hz: 2.0
+  window_s: 0.5
+  walking_heading_offset:
+    value: -1.5707963267948966
+    unit: rad
+    provenance:
+      kind: declared_assumption
+      note: "Mounting convention of the shipped handheld_texting pose (presets/device.yaml, attitude yaw 0; frames.md: device right/top/out, body forward/left/up): device x (right) maps to body forward, so walking heading = device-top yaw - pi/2. Read from the configuration convention, never from truth; no misalignment is estimated."
+  intensity_tolerance:
+    value: 8.0
+    unit: uT
+    provenance: {kind: declared_assumption, note: "Magnetic-disturbance gate: |B| may deviate this much from the IGRF intensity; uncalibrated."}
+  field_std_limit:
+    value: 2.0
+    unit: uT
+    provenance: {kind: declared_assumption, note: "Magnetic-disturbance gate: maximum spread of |B| within the heading window; uncalibrated."}
+  dwell_after:
+    value: 1.5
+    unit: s
+    provenance: {kind: declared_assumption, note: "Dwell is declared when no step has been reported for this long; uncalibrated."}
+noise:
+  sigma_length:
+    value: 0.1
+    unit: m
+    provenance: {kind: declared_assumption, note: "Per-step length noise of the pedestrian filters; uncalibrated."}
+  sigma_heading_step:
+    value: 0.05
+    unit: rad
+    provenance: {kind: declared_assumption, note: "Per-step heading-increment noise; uncalibrated."}
+  scale_walk:
+    value: 1.0e-6
+    unit: '1'
+    provenance: {kind: declared_assumption, note: "Per-step random-walk variance of the step-length scale bias; uncalibrated."}
+  bias_walk:
+    value: 1.0e-8
+    unit: rad2/s3
+    provenance: {kind: declared_assumption, note: "Random-walk density of the vertical gyro bias; uncalibrated."}
+  heading_measurement:
+    value: 0.2
+    unit: rad
+    provenance: {kind: declared_assumption, note: "Magnetometer walking-heading measurement sigma; uncalibrated."}
+  zaru_measurement:
+    value: 0.01
+    unit: rad/s
+    provenance: {kind: declared_assumption, note: "Zero-angular-rate update sigma during dwell; uncalibrated."}
+  gnss_sigma_floor:
+    value: 1.0
+    unit: m
+    provenance: {kind: declared_assumption, note: "Floor applied to the receiver-reported GNSS horizontal sigma; uncalibrated."}
+  fix_sigma_default:
+    value: 3.0
+    unit: m
+    provenance: {kind: declared_assumption, note: "Sigma of a position fix that reports no covariance; uncalibrated."}
+  initial_heading_disturbed:
+    value: 0.8
+    unit: rad
+    provenance: {kind: declared_assumption, note: "Initial heading sigma when the latest magnetometer heading is disturbed; uncalibrated."}
+  initial_scale:
+    value: 0.1
+    unit: '1'
+    provenance: {kind: declared_assumption, note: "Initial sigma of the step-length scale bias; uncalibrated."}
+  initial_bias:
+    value: 0.01
+    unit: rad/s
+    provenance: {kind: declared_assumption, note: "Initial sigma of the vertical gyro bias; uncalibrated."}

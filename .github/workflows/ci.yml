@@ -1,0 +1,75 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: ${{ matrix.os }} / Python ${{ matrix.python }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    # Python 3.14 is optional: a failure there is reported but does not fail the run.
+    continue-on-error: ${{ matrix.experimental }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ["3.13"]
+        experimental: [false]
+        include:
+          - {os: ubuntu-latest, python: "3.14", experimental: true}
+          - {os: windows-latest, python: "3.14", experimental: true}
+    env:
+      QT_QPA_PLATFORM: offscreen
+      MPLBACKEND: Agg
+      PYTHONUTF8: "1"
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      # test_firewall.py looks for lint-imports beside sys.executable; on Windows that holds
+      # only inside a virtual environment.
+      - name: Virtual environment (scripts beside the interpreter)
+        run: |
+          python -m venv .venv
+          python -c "import os; print(os.path.abspath(os.path.join('.venv', 'Scripts' if os.name == 'nt' else 'bin')))" >> "$GITHUB_PATH"
+
+      - name: Install SeamSynth (editable, release pins) and test tools
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[video]" -r ci/requirements-test.txt
+
+      - name: Import origins and command-line smoke test
+        run: |
+          python -c "import thesisim, thesisloc; print(thesisim.__version__); print(thesisim.__file__); print(thesisloc.__file__)"
+          thesisim --version
+          thesisim config schema > /dev/null
+          thesisim world validate
+
+      - name: Ground-truth firewall import contracts
+        run: lint-imports --config importlinter.toml --no-cache --no-logo
+
+      - name: Tests (headless; GUI tests excluded; see conftest.py for skips and platform_digest)
+        run: >
+          python -m pytest -q -p no:cacheprovider -n auto -rsxX
+          04_codebase/tests/thesisim --ignore-glob="*test_gui*"
+
+      - name: Upload golden-digest report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: digest-report-${{ matrix.os }}-py${{ matrix.python }}
+          path: digest-report/
+          if-no-files-found: warn

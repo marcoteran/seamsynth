@@ -1,0 +1,40 @@
+{
+  "1": {
+    "config_hash": "419c75b4c04b37b1c60bbebf8c1ae87525a50808023f2fe8ea43ba2cfcfb1e1e",
+    "parquet": {
+      "accelerometer.parquet": "100654089e4d2a3d94cf0dd76abbb6574d8640e5def42a8e0ae6f1fb1acf5cce",
+      "gyroscope.parquet": "92f8fb273790a1666f249f438ced743e76f3dbd5bb380ce2cdfc6dc261c12b26",
+      "magnetometer.parquet": "94c62699b9c6836c9a529ae2c22eb8f6ff8fd6f06bc264ff40456bab45232122",
+      "sensor_log.parquet": "240a2e518b19e029d34e94d6d7abed8f0597a8874704ff8032a698a19044a5a7",
+      "synthesis_audit.parquet": "55fe0abdf1aa267f71994696c9152778f36fb089642a56e3f793c543bd8ca498",
+      "truth_log.parquet": "f94747ae888bd5f5be9159d1e132d9582ac9b314ed79425b86a0b47735e3bad6"
+    }
+  },
+  "2": {
+    "config_hash": "6903fc2b246132097a28ea23db4165ead2322fb23b8ad6c40f5fa84c0c8ef6da",
+    "parquet": {
+      "accelerometer.parquet": "58e5f6bba80b48680a163d93bea323ae1bb18ebe07c2886df3868ba9a0000d58",
+      "gnss.parquet": "8e350d2a4763fdc5f5571b2343dc7bec533e709dc16c843371b6bbae492b9f1b",
+      "gyroscope.parquet": "b2cc44048523db1a80dfdcd640ea178742b0ad3ed3f70f0fb8f71e1999a08036",
+      "magnetometer.parquet": "774b98916b06d7e0c60c836529b886b8369b8bb9854e5bef63d92a5527632ff3",
+      "sensor_log.parquet": "fd29272b2b05235bdc863cc923537f9a3ff4234fc4e3e2add43ec24b0ad36c0b",
+      "synthesis_audit.parquet": "d2b7e037c5d8793ee8d10719404d5c41b1e70b94296fe639b466f5a0b5c5503c",
+      "truth_log.parquet": "f94747ae888bd5f5be9159d1e132d9582ac9b314ed79425b86a0b47735e3bad6"
+    }
+  },
+  "3": {
+    "config_hash": "95700356c27e7988bd44f9e91beb7dfdd421925e998f64fc92dcdff59d398ee9",
+    "parquet": {
+      "accelerometer.parquet": "f06dd26867774e933335de3a805b977c4cb3a45738d31f2ef81857a5fa66e06f",
+      "ble.parquet": "d0f5433b1a6aff245276a6cc74237420c85606f6296e31070154adffc56c83ba",
+      "gnss.parquet": "a068467f08fdbc87ce50f42cef7e301b8a2d0f1cef24b8f3ca02cb68ae3ecc81",
+      "gyroscope.parquet": "036733c466fc8f4240dba8028eaa3588492754682525d5b5e5e178d037c28cfe",
+      "magnetometer.parquet": "f381140b83eab0beafcfea3393c8feac3338bfc6cb2ee72982545739f2a917ab",
+      "radio_audit.parquet": "af831390e9a2afb1e3f68befb185fd4e454832ef8cc5553fe9b5eba89b84e93f",
+      "sensor_log.parquet": "5c31a9f2b81f899d5405b4ce5343ed4d66fd6fab4259d8070964dd8a770aa53d",
+      "synthesis_audit.parquet": "d2b7e037c5d8793ee8d10719404d5c41b1e70b94296fe639b466f5a0b5c5503c",
+      "truth_log.parquet": "f94747ae888bd5f5be9159d1e132d9582ac9b314ed79425b86a0b47735e3bad6",
+      "wifi.parquet": "f4b24549f6321b62b82dca4b73dad37f7cb40fdc01ab0cdf53986e0c56b19413"
+    }
+  }
+}

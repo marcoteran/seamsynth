@@ -1,0 +1,354 @@
+barometer:
+  clock:
+    id: barometer
+    enabled: false
+    rate:
+      value: 10.0
+      unit: Hz
+      provenance: &id001
+        kind: declared_assumption
+        note: Uncalibrated E0 optional-sensor surrogate; no device or standard verification.
+        verified: false
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.02
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  reference_pressure:
+    value: 101325.0
+    unit: Pa
+    provenance: *id001
+  reference_height:
+    value: 0.0
+    unit: m
+    provenance: *id001
+  scale_height:
+    value: 8500.0
+    unit: m
+    provenance: *id001
+  floor_up:
+    value: 0.0
+    unit: m
+    provenance: *id001
+  weather_drift:
+    value: 0.02
+    unit: Pa/s
+    provenance: *id001
+  weather_diffusion:
+    value: 0.05
+    unit: Pa/sqrt(s)
+    provenance: *id001
+  indoor_offset:
+    value: 8.0
+    unit: Pa
+    provenance: *id001
+  channel:
+    sigma:
+      value: 1.0
+      unit: Pa
+      provenance: *id001
+    quantum:
+      value: 0.1
+      unit: Pa
+      provenance: *id001
+    minimum:
+      value: 30000.0
+      unit: Pa
+      provenance: *id001
+    maximum:
+      value: 110000.0
+      unit: Pa
+      provenance: *id001
+vio:
+  clock:
+    id: vio
+    enabled: false
+    rate:
+      value: 10.0
+      unit: Hz
+      provenance: *id001
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.02
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  initial_scale:
+    value: 1.01
+    unit: '1'
+    provenance: *id001
+  log_scale_drift:
+    value: 0.0005
+    unit: 1/m
+    provenance: *id001
+  initial_heading_error:
+    value: 0.01
+    unit: rad
+    provenance: *id001
+  heading_drift:
+    value: 0.001
+    unit: rad/m
+    provenance: *id001
+  translation:
+    sigma:
+      value: 0.005
+      unit: m
+      provenance: *id001
+    quantum:
+      value: 0.0001
+      unit: m
+      provenance: *id001
+    minimum:
+      value: -100.0
+      unit: m
+      provenance: *id001
+    maximum:
+      value: 100.0
+      unit: m
+      provenance: *id001
+  heading:
+    sigma:
+      value: 0.002
+      unit: rad
+      provenance: *id001
+    quantum:
+      value: 0.0001
+      unit: rad
+      provenance: *id001
+    minimum:
+      value: -10.0
+      unit: rad
+      provenance: *id001
+    maximum:
+      value: 10.0
+      unit: rad
+      provenance: *id001
+  low_texture_zones: []
+  low_texture_tags:
+  - low_texture
+uwb:
+  clock:
+    id: uwb
+    enabled: false
+    rate:
+      value: 10.0
+      unit: Hz
+      provenance: *id001
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.02
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  anchors:
+  - id: anchor_a
+    position:
+    - value: 2.0
+      unit: m
+      provenance: *id001
+    - value: 2.0
+      unit: m
+      provenance: *id001
+    - value: 2.0
+      unit: m
+      provenance: *id001
+  - id: anchor_b
+    position:
+    - value: 30.0
+      unit: m
+      provenance: *id001
+    - value: 2.0
+      unit: m
+      provenance: *id001
+    - value: 2.0
+      unit: m
+      provenance: *id001
+  maximum_range:
+    value: 60.0
+    unit: m
+    provenance: *id001
+  nlos_bias:
+    value: 0.5
+    unit: m
+    provenance: *id001
+  nlos_spread:
+    value: 0.25
+    unit: m
+    provenance: *id001
+  channel:
+    sigma:
+      value: 0.05
+      unit: m
+      provenance: *id001
+    quantum:
+      value: 0.01
+      unit: m
+      provenance: *id001
+    minimum:
+      value: 0.0
+      unit: m
+      provenance: *id001
+    maximum:
+      value: 1000.0
+      unit: m
+      provenance: *id001
+context:
+  clock:
+    id: context
+    enabled: false
+    rate:
+      value: 1.0
+      unit: Hz
+      provenance: *id001
+    offset:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    latency:
+      value: 0.02
+      unit: s
+      provenance: *id001
+    timestamp_jitter:
+      value: 0.0
+      unit: s
+      provenance: *id001
+    dropout_probability:
+      value: 0.0
+      unit: '1'
+      provenance: *id001
+  channels:
+  - id: ambient_light
+    indoor:
+      value: 300.0
+      unit: lux
+      provenance: *id001
+    outdoor:
+      value: 10000.0
+      unit: lux
+      provenance: *id001
+    channel:
+      sigma:
+        value: 50.0
+        unit: lux
+        provenance: *id001
+      quantum:
+        value: 1.0
+        unit: lux
+        provenance: *id001
+      minimum:
+        value: 0.0
+        unit: lux
+        provenance: *id001
+      maximum:
+        value: 120000.0
+        unit: lux
+        provenance: *id001
+  - id: satellites_visible
+    indoor:
+      value: 3.0
+      unit: count
+      provenance: *id001
+    outdoor:
+      value: 18.0
+      unit: count
+      provenance: *id001
+    channel:
+      sigma:
+        value: 1.0
+        unit: count
+        provenance: *id001
+      quantum:
+        value: 1.0
+        unit: count
+        provenance: *id001
+      minimum:
+        value: 0.0
+        unit: count
+        provenance: *id001
+      maximum:
+        value: 64.0
+        unit: count
+        provenance: *id001
+  - id: mean_cn0
+    indoor:
+      value: 18.0
+      unit: dB-Hz
+      provenance: *id001
+    outdoor:
+      value: 42.0
+      unit: dB-Hz
+      provenance: *id001
+    channel:
+      sigma:
+        value: 2.0
+        unit: dB-Hz
+        provenance: *id001
+      quantum:
+        value: 0.1
+        unit: dB-Hz
+        provenance: *id001
+      minimum:
+        value: 0.0
+        unit: dB-Hz
+        provenance: *id001
+      maximum:
+        value: 65.0
+        unit: dB-Hz
+        provenance: *id001
+  - id: cellular_rsrp
+    indoor:
+      value: -105.0
+      unit: dBm
+      provenance: *id001
+    outdoor:
+      value: -85.0
+      unit: dBm
+      provenance: *id001
+    channel:
+      sigma:
+        value: 3.0
+        unit: dBm
+        provenance: *id001
+      quantum:
+        value: 0.1
+        unit: dBm
+        provenance: *id001
+      minimum:
+        value: -160.0
+        unit: dBm
+        provenance: *id001
+      maximum:
+        value: -30.0
+        unit: dBm
+        provenance: *id001

@@ -1,0 +1,21 @@
+ellipsoid:
+  semimajor_axis:
+    value: 6378137.0
+    unit: m
+    provenance:
+      kind: standard
+      reference: 'https://earth-info.nga.mil/index.php?dir=wgs84&action=wgs84'
+      note: 'NGA WGS 84 defining-parameters table, checked 2026-09-17.'
+      verified: true
+  inverse_flattening:
+    value: 298.257223563
+    unit: '1'
+    provenance:
+      kind: standard
+      reference: 'https://earth-info.nga.mil/index.php?dir=wgs84&action=wgs84'
+      note: 'NGA WGS 84 defining-parameters table, checked 2026-09-17.'
+      verified: true
+anchor:
+  latitude: {value: 4.7110, unit: deg, provenance: &bogota {kind: declared_assumption, reference: null, note: 'User-requested editable Bogota placeholder, not a surveyed reference point.', verified: false}}
+  longitude: {value: -74.0721, unit: deg, provenance: *bogota}
+  height: {value: 2600.0, unit: m, provenance: *bogota}

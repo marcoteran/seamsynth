@@ -1,0 +1,16 @@
+enabled: true
+length_coefficient:
+  value: 0.55
+  unit: m/(m/s2)^0.25
+  provenance: &assumption
+    kind: declared_assumption
+    note: Uncalibrated measured-prominence fourth-root length and gyro-only heading approximation.
+    verified: false
+calibration_error: {value: 0.05, unit: '1', provenance: *assumption}
+minimum_length: {value: 0.1, unit: m, provenance: *assumption}
+maximum_length: {value: 1.2, unit: m, provenance: *assumption}
+initial_heading: {value: 0.0, unit: rad, provenance: *assumption}
+walking_heading_offset: {value: 0.0, unit: rad, provenance: *assumption}
+tilt_time_constant: {value: 0.2, unit: s, provenance: *assumption}
+maximum_gap: {value: 0.3, unit: s, provenance: *assumption}
+latency: {value: 0.01, unit: s, provenance: *assumption}

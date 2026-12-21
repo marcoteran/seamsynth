@@ -1,0 +1,60 @@
+[build-system]
+requires = ["setuptools==82.0.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thesisim"
+dynamic = ["version"]
+description = "SeamSynth: synthetic pedestrian simulator for indoor and outdoor localization engineering"
+readme = "README.md"
+requires-python = ">=3.13,<3.15"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "Marco Tulio Terán De La Hoz"}]
+dependencies = [
+    "numpy==2.5.0",
+    "scipy==1.18.0",
+    "pandas==3.0.3",
+    "scikit-learn==1.9.0",
+    "matplotlib==3.11.0",
+    "cycler==0.12.1",
+    "PyYAML==6.0.3",
+    "pydantic==2.13.5",
+    "shapely==2.1.2",
+    "pyarrow==25.0.1",
+    "ppigrf==2.1.0",
+    "joblib==1.5.3",
+    "PyWavelets==1.9.0",
+]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering",
+]
+
+[project.optional-dependencies]
+gui = ["PySide6==6.8.3", "pyqtgraph==0.14.0"]
+video = ["Pillow==12.3.0", "imageio-ffmpeg==0.6.0"]
+onnx = ["onnxruntime==1.30.0"]
+torch = ["torch==2.13.0"]
+sim-fgo = [
+    "gtsam==4.3.0; sys_platform == 'linux' and python_version >= '3.11' and python_version < '3.15'",
+]
+
+[project.scripts]
+thesisim = "thesisim.cli:main"
+
+[tool.setuptools]
+include-package-data = false
+
+[tool.setuptools.dynamic]
+version = {attr = "thesisim.__version__"}
+
+[tool.setuptools.packages.find]
+where = ["04_codebase/src"]
+include = ["thesisim", "thesisim.*", "thesisloc", "thesisloc.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+thesisim = ["py.typed", "presets/*.yaml"]

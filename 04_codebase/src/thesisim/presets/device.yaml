@@ -1,0 +1,35 @@
+initial_mode: handheld_texting
+mounting_misalignment:
+  roll: &zero {value: 0.0, unit: rad, provenance: &assumption {kind: declared_assumption, reference: null, note: "Uncalibrated carrying-orientation assumption; editable, not measured biomechanics.", verified: false}}
+  pitch: *zero
+  yaw: *zero
+poses:
+  - mode: handheld_texting
+    attitude:
+      roll: *zero
+      pitch: {value: -0.8, unit: rad, provenance: *assumption}
+      yaw: *zero
+    roll_sway: {value: 0.02, unit: rad, provenance: *assumption}
+    pitch_swing: {value: 0.04, unit: rad, provenance: *assumption}
+  - mode: swinging_hand
+    attitude:
+      roll: {value: 1.5707963267948966, unit: rad, provenance: *assumption}
+      pitch: *zero
+      yaw: *zero
+    roll_sway: {value: 0.05, unit: rad, provenance: *assumption}
+    pitch_swing: {value: 0.6, unit: rad, provenance: *assumption}
+  - mode: trouser_pocket
+    attitude:
+      roll: {value: 1.5707963267948966, unit: rad, provenance: *assumption}
+      pitch: {value: 0.1, unit: rad, provenance: *assumption}
+      yaw: {value: 0.2, unit: rad, provenance: *assumption}
+    roll_sway: {value: 0.04, unit: rad, provenance: *assumption}
+    pitch_swing: {value: 0.15, unit: rad, provenance: *assumption}
+  - mode: phone_call
+    attitude:
+      roll: {value: 1.5707963267948966, unit: rad, provenance: *assumption}
+      pitch: {value: -0.2, unit: rad, provenance: *assumption}
+      yaw: {value: 0.3, unit: rad, provenance: *assumption}
+    roll_sway: {value: 0.01, unit: rad, provenance: *assumption}
+    pitch_swing: {value: 0.02, unit: rad, provenance: *assumption}
+events: []

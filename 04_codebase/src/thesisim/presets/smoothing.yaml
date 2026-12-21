@@ -1,0 +1,3 @@
+clearance: {value: 0.03, unit: m, provenance: &assumption {kind: declared_assumption, reference: null, note: "Engineering path-shaping assumption; not a calibrated physiological pedestrian parameter. Certify against original body-center free space.", verified: false}}
+minimum_radius: {value: 0.15, unit: m, provenance: *assumption}
+preferred_radius: {value: 0.30, unit: m, provenance: *assumption}

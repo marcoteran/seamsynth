@@ -1,0 +1,25 @@
+model: multi_wall
+reference_distance:
+  value: 1.0
+  unit: m
+  provenance: &corpus
+    kind: thesis_corpus
+    reference: 04_codebase/src/thesisloc/simulation/sensors.py::rss_log_distance_dbm
+    note: Existing corpus convention, not measured site calibration.
+    verified: false
+exponent:
+  value: 2.0
+  unit: '1'
+  provenance: *corpus
+breakpoint:
+  value: 5.0
+  unit: m
+  provenance: &assumption
+    kind: declared_assumption
+    note: Uncalibrated engineering dual-slope default; unused by multi_wall.
+    verified: false
+far_exponent:
+  value: 3.0
+  unit: '1'
+  provenance: *assumption
+saturation_loss: null

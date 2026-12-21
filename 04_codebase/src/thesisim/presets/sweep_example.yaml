@@ -1,0 +1,30 @@
+# Example thesisim batch sweep (synthetic E0 engineering output; not evidence).
+# One-at-a-time design over the default scenario: the baseline point, then each factor's
+# other level with the other factor at its baseline (3 design points).
+#   python -m thesisim batch plan 04_codebase/src/thesisim/presets/sweep_example.yaml
+#   python -m thesisim batch run 04_codebase/src/thesisim/presets/sweep_example.yaml --n-runs 2 --workers 2
+# Swept values are declared assumptions; their provenance note is
+# "batch sweep level <factor>=<level>".
+schema_version: 1
+name: sweep_example
+description: >-
+  Example: GNSS sigma scale inside the street urban canyon and BLE beacons per building,
+  one at a time around the shipped defaults (4.0 and 4).
+base:
+  sensors: null
+  models: null
+  estimation: null
+  duration_s: null
+design:
+  kind: one_at_a_time
+factors:
+  - name: canyon_sigma
+    alias: canyon_sigma_scale
+    levels: [4.0, 2.0]
+    baseline: 4.0
+  - name: ble
+    alias: ble_beacons
+    levels: [4, 8]
+    baseline: 4
+batch_master_seed: null
+log_level: summary

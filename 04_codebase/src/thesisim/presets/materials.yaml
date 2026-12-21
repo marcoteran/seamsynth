@@ -1,0 +1,42 @@
+# Unverified engineering placeholders, NOT measured material properties.
+materials:
+  - name: concrete
+    loss_24: {value: 12.0, unit: dB, provenance: &assumption {kind: declared_assumption, reference: null, note: "Editable engineering placeholder; not calibrated or literature-verified.", verified: false}}
+    loss_5: {value: 18.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.5, unit: '1', provenance: *assumption}
+    magnetic_relevant: true
+  - name: brick
+    loss_24: {value: 6.0, unit: dB, provenance: *assumption}
+    loss_5: {value: 9.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.4, unit: '1', provenance: *assumption}
+    magnetic_relevant: false
+  - name: drywall
+    loss_24: {value: 3.0, unit: dB, provenance: *assumption}
+    loss_5: {value: 5.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.2, unit: '1', provenance: *assumption}
+    magnetic_relevant: false
+  - name: glass
+    loss_24: {value: 2.0, unit: dB, provenance: *assumption}
+    loss_5: {value: 3.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.2, unit: '1', provenance: *assumption}
+    magnetic_relevant: false
+  - name: low_e_glass
+    loss_24: {value: 15.0, unit: dB, provenance: *assumption}
+    loss_5: {value: 20.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.6, unit: '1', provenance: *assumption}
+    magnetic_relevant: false
+  - name: wood
+    loss_24: {value: 3.0, unit: dB, provenance: *assumption}
+    loss_5: {value: 4.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.2, unit: '1', provenance: *assumption}
+    magnetic_relevant: false
+  - name: metal
+    loss_24: {value: 25.0, unit: dB, provenance: *assumption}
+    loss_5: {value: 30.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.9, unit: '1', provenance: *assumption}
+    magnetic_relevant: true
+  - name: human_body
+    loss_24: {value: 5.0, unit: dB, provenance: *assumption}
+    loss_5: {value: 7.0, unit: dB, provenance: *assumption}
+    reflection_magnitude: {value: 0.1, unit: '1', provenance: *assumption}
+    magnetic_relevant: false

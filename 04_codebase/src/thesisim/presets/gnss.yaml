@@ -1,0 +1,109 @@
+clock:
+  id: gnss
+  enabled: true
+  rate:
+    value: 1.0
+    unit: Hz
+    provenance: &id001
+      kind: declared_assumption
+      reference: null
+      verified: false
+      note: Uncalibrated GNSS scenario model; not satellite geometry, hardware calibration
+        or rain attenuation physics.
+  offset:
+    value: 0.0
+    unit: s
+    provenance: *id001
+  latency:
+    value: 0.2
+    unit: s
+    provenance: *id001
+  timestamp_jitter:
+    value: 0.001
+    unit: s
+    provenance: *id001
+  dropout_probability:
+    value: 0.0
+    unit: '1'
+    provenance: *id001
+horizontal_sigma:
+  value: 3.0
+  unit: m
+  provenance: *id001
+vertical_sigma:
+  value: 5.0
+  unit: m
+  provenance: *id001
+correlated_fraction:
+  value: 0.8
+  unit: '1'
+  provenance: *id001
+tau:
+  value: 30.0
+  unit: s
+  provenance: *id001
+penetration:
+  value: 1.5
+  unit: m
+  provenance: *id001
+transition_sigma_scale:
+  value: 3.0
+  unit: '1'
+  provenance: *id001
+transition_availability:
+  value: 0.5
+  unit: '1'
+  provenance: *id001
+warm_min:
+  value: 2.0
+  unit: s
+  provenance: *id001
+warm_max:
+  value: 8.0
+  unit: s
+  provenance: *id001
+hot_min:
+  value: 0.5
+  unit: s
+  provenance: *id001
+hot_max:
+  value: 2.0
+  unit: s
+  provenance: *id001
+hot_memory:
+  value: 30.0
+  unit: s
+  provenance: *id001
+loss_min:
+  value: 1.0
+  unit: s
+  provenance: *id001
+loss_max:
+  value: 3.0
+  unit: s
+  provenance: *id001
+reporting_factor:
+  value: 1.0
+  unit: '1'
+  provenance: *id001
+outlier_scale:
+  value: 15.0
+  unit: m
+  provenance: *id001
+tail_df:
+  value: 3.0
+  unit: '1'
+  provenance: *id001
+satellites_view:
+  value: 18.0
+  unit: '1'
+  provenance: *id001
+satellites_use:
+  value: 12.0
+  unit: '1'
+  provenance: *id001
+cn0:
+  value: 40.0
+  unit: dB-Hz
+  provenance: *id001
+quality_zones: []

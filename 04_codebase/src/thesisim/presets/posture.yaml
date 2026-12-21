@@ -1,0 +1,29 @@
+standing_height:
+  value: 1.0
+  unit: m
+  provenance: {kind: declared_assumption, reference: null, note: "Uncalibrated body-reference height above the floor; not phone height.", verified: false}
+seated_height:
+  value: 0.65
+  unit: m
+  provenance: {kind: declared_assumption, reference: null, note: "Uncalibrated seated body-reference height; not seat-surface or phone height.", verified: false}
+minimum_transition_duration:
+  value: 2.0
+  unit: s
+  provenance: {kind: declared_assumption, reference: null, note: "Minimum sitting/rising/transfer duration; limits may lengthen it.", verified: false}
+transfer_speed:
+  value: 0.35
+  unit: m/s
+  provenance: {kind: declared_assumption, reference: null, note: "Maximum slow chair-transfer speed, separate from walking cruise speed.", verified: false}
+transfer_acceleration:
+  value: 0.5
+  unit: m/s^2
+  provenance: {kind: declared_assumption, reference: null, note: "Maximum chair-transfer acceleration magnitude.", verified: false}
+vertical_speed:
+  value: 0.4
+  unit: m/s
+  provenance: {kind: declared_assumption, reference: null, note: "Maximum vertical body-reference speed while sitting or rising.", verified: false}
+vertical_acceleration:
+  value: 0.8
+  unit: m/s^2
+  provenance: {kind: declared_assumption, reference: null, note: "Maximum vertical body-reference acceleration magnitude.", verified: false}
+visits: []

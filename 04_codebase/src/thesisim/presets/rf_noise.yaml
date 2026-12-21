@@ -1,0 +1,27 @@
+noise:
+  shadowing_enabled: true
+  fading_enabled: true
+  temporal_enabled: true
+  body_enabled: true
+  detection_enabled: true
+  indoor_sigma: {value: 3.0, unit: dB, provenance: &assumption {kind: declared_assumption, note: "Uncalibrated synthetic RF assumption, not device or site measurements.", verified: false}}
+  outdoor_sigma: {value: 2.0, unit: dB, provenance: *assumption}
+  indoor_correlation_length: {value: 4.0, unit: m, provenance: *assumption}
+  outdoor_correlation_length: {value: 8.0, unit: m, provenance: *assumption}
+  shadow_grid_spacing: {value: 2.0, unit: m, provenance: *assumption}
+  rician_k: {value: 4.0, unit: '1', provenance: *assumption}
+  temporal_sigma: {value: 1.0, unit: dB, provenance: *assumption}
+  temporal_tau: {value: 5.0, unit: s, provenance: *assumption}
+  texting_loss: {value: 6.0, unit: dB, provenance: *assumption}
+  swinging_loss: {value: 4.0, unit: dB, provenance: *assumption}
+  pocket_loss: {value: 10.0, unit: dB, provenance: *assumption}
+  call_loss: {value: 8.0, unit: dB, provenance: *assumption}
+  detection_scale: {value: 2.0, unit: dB, provenance: *assumption}
+receiver:
+  offset: {value: 0.0, unit: dB, provenance: *assumption}
+  gain: {value: 1.0, unit: '1', provenance: *assumption}
+  quantization: {value: 1.0, unit: dB, provenance: *assumption}
+  ble_sensitivity: {value: -95.0, unit: dBm, provenance: *assumption}
+  wifi_sensitivity: {value: -100.0, unit: dBm, provenance: *assumption}
+  saturation: {value: -20.0, unit: dBm, provenance: *assumption}
+  latency: {value: 0.05, unit: s, provenance: *assumption}

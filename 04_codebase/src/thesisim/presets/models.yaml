@@ -1,0 +1,67 @@
+# M5 model-layer presets. Every physical value carries provenance. Declared assumptions are
+# editable engineering placeholders, not calibrated or validated model performance.
+exp_ml_07_encoding:
+  # Located corpus settings of 04_codebase/configs/exp_ml_07_common.yaml: floor -104 dBm,
+  # margin 6 dB, c -110 dBm, alpha 24 (exponential), beta 2 (powed). This is a
+  # preprocessing preset only; the frozen exploratory EXP-ML-07 disposition is unchanged.
+  encoding: exponential
+  sensitivity_floor_dbm: -104.0
+  below_floor_margin_db: 6.0
+  c_dbm: -110.0
+  alpha: 24.0
+  beta: 2.0
+corpus_multilateration:
+  rss_at_d0: {value: -41.5, unit: dBm, provenance: {kind: thesis_corpus, reference: "04_codebase/src/thesisloc/simulation/sensors.py::synthesize_measurements", note: "Corpus EQ-004 BLE intercept at 1 m; E1 convention, not a site calibration of thesisim's multi-wall world.", verified: false}}
+  d0: {value: 1.0, unit: m, provenance: {kind: thesis_corpus, reference: "04_codebase/src/thesisloc/simulation/sensors.py::synthesize_measurements", note: "Corpus EQ-004 reference distance.", verified: false}}
+  path_loss_exponent: {value: 2.0, unit: '1', provenance: {kind: thesis_corpus, reference: "04_codebase/src/thesisloc/simulation/sensors.py::synthesize_measurements", note: "Corpus EQ-004 line-of-sight exponent; wall losses are not modelled by this inversion.", verified: false}}
+dummies:
+- name: dummy_ble
+  type: dummy_ble
+  target:
+    median: {value: 2.0, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared BLE-model error level for the default project; not a measured or published value."}}
+    p75: {value: 3.0, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared BLE-model error level for the default project; not a measured or published value."}}
+  spatial_length: {value: 5.0, unit: m, provenance: {kind: declared_assumption, note: "Declared error correlation length; uncalibrated."}}
+  spatial_fraction: 0.5
+  ar1_coefficient: 0.8
+  availability:
+  - {modality: ble, min_count: 3}
+  window_s: 2.0
+  rate_hz: 1.0
+- name: dummy_wifi
+  type: dummy_wifi
+  target:
+    median: {value: 3.0, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared Wi-Fi-model error level for the default project; not a measured or published value."}}
+    p75: {value: 4.5, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared Wi-Fi-model error level for the default project; not a measured or published value."}}
+  spatial_length: {value: 8.0, unit: m, provenance: {kind: declared_assumption, note: "Declared error correlation length; uncalibrated."}}
+  spatial_fraction: 0.5
+  ar1_coefficient: 0.8
+  availability:
+  - {modality: wifi, min_count: 3}
+  window_s: 4.0
+  rate_hz: 0.5
+- name: dummy_ble_wifi
+  type: dummy_ble_wifi
+  target:
+    median: {value: 1.7, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared BLE+Wi-Fi-model error level for the default project; not a measured or published value."}}
+    p75: {value: 2.5, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared BLE+Wi-Fi-model error level for the default project; not a measured or published value."}}
+  spatial_length: {value: 5.0, unit: m, provenance: {kind: declared_assumption, note: "Declared error correlation length; uncalibrated."}}
+  spatial_fraction: 0.5
+  ar1_coefficient: 0.8
+  availability:
+  - {modality: ble, min_count: 2}
+  - {modality: wifi, min_count: 2}
+  window_s: 4.0
+  rate_hz: 1.0
+- name: dummy_magnetic
+  type: dummy_magnetic
+  target:
+    median: {value: 2.8, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared magnetic-model error level for the default project; not a measured or published value."}}
+    p75: {value: 4.0, unit: m, provenance: {kind: declared_assumption, note: "Moderate declared magnetic-model error level for the default project; not a measured or published value."}}
+  distribution: {family: gaussian_outlier, outlier_probability: 0.05, outlier_scale: 4.0}
+  spatial_length: {value: 3.0, unit: m, provenance: {kind: declared_assumption, note: "Declared error correlation length; uncalibrated."}}
+  spatial_fraction: 0.5
+  ar1_coefficient: 0.9
+  availability:
+  - {modality: magnetic, min_count: 10}
+  window_s: 2.0
+  rate_hz: 1.0

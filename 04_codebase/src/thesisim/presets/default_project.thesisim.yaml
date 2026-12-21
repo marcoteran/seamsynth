@@ -1,0 +1,814 @@
+schema_version: 1
+project_name: default
+run_seed: 20260917
+survey_seed: 20260918
+batch_master_seed: 20260919
+presentation:
+  playback_rate: 1.0
+  theme: light
+world:
+  office:
+    occupants: 12
+    desk_layout: clusters
+    furniture_set:
+    - desk
+    - chair
+    - meeting_table
+    - kitchen_counter
+    - refrigerator
+    - server_rack
+    width:
+      value: 18.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    depth:
+      value: 12.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    exterior_thickness:
+      value: 0.25
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    interior_thickness:
+      value: 0.12
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    corridor_width:
+      value: 1.5
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    body_radius:
+      value: 0.25
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    entrance_width:
+      value: 1.8
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    interior_door_width:
+      value: 0.9
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    restroom_door_width:
+      value: 0.8
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    window_width:
+      value: 1.5
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    window_spacing:
+      value: 3.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    desk_width:
+      value: 1.6
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    desk_depth:
+      value: 0.8
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    chair_size:
+      value: 0.6
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    circulation:
+      value: 1.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    lobby_width:
+      value: 4.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    lobby_depth:
+      value: 3.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    column_spacing:
+      value: 6.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    column_width:
+      value: 0.3
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    table_width:
+      value: 2.4
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    table_depth:
+      value: 1.2
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    counter_width:
+      value: 1.8
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    counter_depth:
+      value: 0.6
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    refrigerator_size:
+      value: 0.7
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    rack_size:
+      value: 0.5
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    placement_jitter:
+      value: 0.1
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    metal_moment:
+      value: 0.2
+      unit: A m2
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    column_moment:
+      value: 0.5
+      unit: A m2
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    nonmetal_moment:
+      value: 0.0
+      unit: A m2
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable engineering office design assumption; no building-code or physical
+          calibration claim.
+        verified: false
+    room_program:
+    - id: meeting
+      kind: meeting
+      width:
+        value: 4.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+      depth:
+        value: 3.5
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+    - id: manager
+      kind: manager
+      width:
+        value: 3.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+      depth:
+        value: 3.5
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+    - id: kitchenette
+      kind: kitchenette
+      width:
+        value: 3.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+      depth:
+        value: 2.5
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+    - id: restroom_1
+      kind: restroom
+      width:
+        value: 1.8
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+      depth:
+        value: 2.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+    - id: restroom_2
+      kind: restroom
+      width:
+        value: 1.8
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+      depth:
+        value: 2.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+    - id: storage
+      kind: storage
+      width:
+        value: 2.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+      depth:
+        value: 2.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering office design assumption; no building-code or
+            physical calibration claim.
+          verified: false
+  street:
+    sidewalk_width:
+      value: 3.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    road_width:
+      value: 10.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    building_offset:
+      value: 60.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    street_margin:
+      value: 5.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    crosswalk_width:
+      value: 4.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    crosswalk_x:
+      value: 48.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    canyon_start:
+      value: 20.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    canyon_length:
+      value: 25.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    transition_width:
+      value: 3.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    neighbor_width:
+      value: 25.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    neighbor_depth:
+      value: 12.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    neighbor_height:
+      value: 25.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    canyon_sigma_scale:
+      value: 4.0
+      unit: '1'
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    canyon_bias:
+      value: 5.0
+      unit: m
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    canyon_outlier_probability:
+      value: 0.05
+      unit: '1'
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    canyon_availability_probability:
+      value: 0.7
+      unit: '1'
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    canyon_tau:
+      value: 30.0
+      unit: s
+      provenance:
+        kind: declared_assumption
+        reference: null
+        note: Editable synthetic street/GNSS scenario assumption; rain is a proxy,
+          not L-band rain physics.
+        verified: false
+    rain_enabled: false
+  geodesy:
+    ellipsoid:
+      semimajor_axis:
+        value: 6378137.0
+        unit: m
+        provenance:
+          kind: standard
+          reference: https://earth-info.nga.mil/index.php?dir=wgs84&action=wgs84
+          note: NGA WGS 84 defining-parameters table, checked 2026-09-17.
+          verified: true
+      inverse_flattening:
+        value: 298.257223563
+        unit: '1'
+        provenance:
+          kind: standard
+          reference: https://earth-info.nga.mil/index.php?dir=wgs84&action=wgs84
+          note: NGA WGS 84 defining-parameters table, checked 2026-09-17.
+          verified: true
+    anchor:
+      latitude:
+        value: 4.711
+        unit: deg
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: User-requested editable Bogota placeholder, not a surveyed reference
+            point.
+          verified: false
+      longitude:
+        value: -74.0721
+        unit: deg
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: User-requested editable Bogota placeholder, not a surveyed reference
+            point.
+          verified: false
+      height:
+        value: 2600.0
+        unit: m
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: User-requested editable Bogota placeholder, not a surveyed reference
+            point.
+          verified: false
+  materials:
+    materials:
+    - name: concrete
+      loss_24:
+        value: 12.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 18.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.5
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: true
+    - name: brick
+      loss_24:
+        value: 6.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 9.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.4
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: false
+    - name: drywall
+      loss_24:
+        value: 3.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 5.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.2
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: false
+    - name: glass
+      loss_24:
+        value: 2.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 3.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.2
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: false
+    - name: low_e_glass
+      loss_24:
+        value: 15.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 20.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.6
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: false
+    - name: wood
+      loss_24:
+        value: 3.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 4.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.2
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: false
+    - name: metal
+      loss_24:
+        value: 25.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 30.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.9
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: true
+    - name: human_body
+      loss_24:
+        value: 5.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      loss_5:
+        value: 7.0
+        unit: dB
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      reflection_magnitude:
+        value: 0.1
+        unit: '1'
+        provenance:
+          kind: declared_assumption
+          reference: null
+          note: Editable engineering placeholder; not calibrated or literature-verified.
+          verified: false
+      magnetic_relevant: false
+  layout_seed_a: 11
+  layout_seed_b: 12

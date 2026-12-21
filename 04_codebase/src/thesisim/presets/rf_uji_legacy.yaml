@@ -1,0 +1,8 @@
+wifi_sensitivity:
+  value: -104.0
+  unit: dBm
+  provenance:
+    kind: thesis_corpus
+    reference: 04_codebase/configs/exp_ml_07_common.yaml
+    note: Historical UJI-derived floor used by EXP-ML-07; this reuse does not validate past ML claims or calibrate a new device.
+    verified: false

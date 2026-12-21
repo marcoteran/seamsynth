@@ -1,0 +1,29 @@
+[tool.importlinter]
+root_packages = ["thesisim", "thesisloc"]
+
+[[tool.importlinter.contracts]]
+name = "Ordinary inference cannot depend on truth or synthesis"
+type = "forbidden"
+source_modules = ["thesisim.estimation", "thesisim.models"]
+forbidden_modules = [
+  "thesisim.truth", "thesisim.pedestrian", "thesisim.sensors",
+  "thesisim.evaluation", "thesisim.radiomap", "thesisim.oracle",
+]
+# The only allow-listed truth paths of S4: dummy models (REQ-MDL-041..044) and labelled
+# [ORACLE] arms (REQ-EST-054/056), each through its own oracle module.
+ignore_imports = [
+  "thesisim.models.dummy -> thesisim.oracle.channel",
+  "thesisim.estimation.oracle_arms -> thesisim.oracle.segments",
+]
+
+[[tool.importlinter.contracts]]
+name = "Headless layers cannot import the desktop GUI"
+type = "forbidden"
+source_modules = [
+  "thesisim.core", "thesisim.world", "thesisim.pedestrian", "thesisim.rf",
+  "thesisim.magnetic", "thesisim.gnss", "thesisim.sensors", "thesisim.radiomap",
+  "thesisim.models", "thesisim.estimation", "thesisim.truth", "thesisim.evaluation",
+  "thesisim.figures", "thesisim.io", "thesisim.batch", "thesisim.render",
+  "thesisim.oracle",
+]
+forbidden_modules = ["thesisim.gui"]

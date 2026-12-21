@@ -1,0 +1,12 @@
+approach_offset:
+  value: 0.30
+  unit: m
+  provenance: {kind: declared_assumption, reference: null, note: "Maximum normal approach/exit offset from door center; shortened near neighboring constraints; uncalibrated.", verified: false}
+slowdown_distance:
+  value: 1.0
+  unit: m
+  provenance: {kind: declared_assumption, reference: null, note: "Distance from finite aperture line used to conservatively cap entire contacting curve pieces.", verified: false}
+speed_limit:
+  value: 0.65
+  unit: m/s
+  provenance: {kind: declared_assumption, reference: null, note: "Door-neighborhood speed ceiling; bounded braking anticipates it; not calibrated pedestrian behavior.", verified: false}

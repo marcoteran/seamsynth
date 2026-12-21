@@ -1,0 +1,8 @@
+workstation_dwell: {value: 20, unit: s, provenance: &dwell {kind: declared_assumption, reference: null, note: "Editable synthetic tour dwell; no acquisition or duration calibration.", verified: false}}
+meeting_dwell: {value: 30, unit: s, provenance: *dwell}
+kitchenette_dwell: {value: 15, unit: s, provenance: *dwell}
+geometry_provenance:
+  kind: declared_assumption
+  reference: null
+  note: "Route derived from the configured access points, door centers, largest free room component and street zones; workstation starts beside the chair, not inside it."
+  verified: false

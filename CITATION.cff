@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+type: software
+title: "SeamSynth: synthetic pedestrian simulator for indoor and outdoor localization engineering"
+version: "1.0.0"
+license: MIT
+doi: "10.5281/zenodo.25495696"
+repository-code: "https://github.com/marcoteran/seamsynth"
+authors:
+  - family-names: "Terán De La Hoz"
+    given-names: "Marco Tulio"
+    affiliation: "Pontificia Universidad Javeriana; Universidad Sergio Arboleda"
+    orcid: "https://orcid.org/0000-0001-8505-5577"
+keywords:
+  - indoor positioning
+  - indoor-outdoor transition
+  - sensor simulation
+  - pedestrian dead reckoning
+  - reproducibility
+  - synthetic data
+abstract: >-
+  SeamSynth 1.0.0 (Python distribution, import package and command `thesisim`) generates
+  synthetic smartphone inertial, magnetic, step, pedestrian dead-reckoning, Wi-Fi, BLE and GNSS
+  reports for a pedestrian route between buildings. It records the provenance of each packaged
+  physical default, restricts estimator access to ground truth through import contracts (in the
+  default pipeline, labeled dummy models still supply truth-derived position fixes), and replays
+  seeded runs. All outputs are synthetic; the software has not been validated against
+  measurements.

@@ -1,0 +1,16 @@
+initial_dwell:
+  value: 5.0
+  unit: s
+  provenance:
+    kind: declared_assumption
+    reference: null
+    note: Integrated control-ready tour starts seated for five seconds; not an observed human dwell.
+    verified: false
+visit_dwell:
+  value: 10.0
+  unit: s
+  provenance:
+    kind: declared_assumption
+    reference: null
+    note: Integrated tour visit duration chosen for a four-to-six-minute engineering demonstration including control reserves; not acquisition data.
+    verified: false

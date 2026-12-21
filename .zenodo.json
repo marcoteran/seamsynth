@@ -1,0 +1,23 @@
+{
+  "title": "SeamSynth: synthetic pedestrian simulator for indoor and outdoor localization engineering",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Terán De La Hoz, Marco Tulio",
+      "affiliation": "Pontificia Universidad Javeriana; Universidad Sergio Arboleda",
+      "orcid": "0000-0001-8505-5577"
+    }
+  ],
+  "description": "<p>SeamSynth 1.0.0 (Python distribution, import package and command thesisim) generates synthetic smartphone inertial, magnetic, step, pedestrian dead-reckoning, Wi-Fi, BLE and GNSS reports for a pedestrian route that leaves one building, crosses a street and enters another. It records the provenance of each packaged physical default, restricts estimator access to ground truth through import contracts and a hash-verified sensor-log reader (in the default pipeline, labeled dummy models still supply truth-derived position fixes), and replays seeded runs.</p><p>All outputs are synthetic. The software has not been validated against measurements and reports no field positioning accuracy. Source: commit 3a84c3a of the author's private development repository, exported without manuscripts, datasets or evidence records.</p><p>Development note: artificial intelligence tools were used in the development of this software, under the author's direction. The author reviewed the software and takes responsibility for the release. It supports the author's doctoral research on indoor-outdoor localization and an accompanying research article.</p>",
+  "keywords": [
+    "indoor positioning",
+    "indoor-outdoor transition",
+    "sensor simulation",
+    "pedestrian dead reckoning",
+    "reproducibility",
+    "synthetic data"
+  ]
+}
